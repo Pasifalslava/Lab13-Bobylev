@@ -7,15 +7,11 @@
 
         int sum = Add(12, 8);
         Console.WriteLine(sum);
-        Console.WriteLine(Add(20, 15));
-
-        Console.WriteLine(IsEven(7) ? "7 — чётное" : "7 — нечётное");
         Console.WriteLine(IsEven(20) ? "20 — чётное" : "20 — нечётное");
-        Console.WriteLine(IsEven(-4) ? "-4 — чётное" : "-4 — нечётное");
-
         Console.WriteLine(Max(100, 40));
-        Console.WriteLine(Max(-5, -2));
-        Console.WriteLine(Max(10, 10));
+
+        Console.WriteLine(DoubleNumber(7));
+        Console.WriteLine(Difference(15, 6));
     }
 
     static void ShowMessage()
@@ -48,5 +44,15 @@
         {
             return b;
         }
+    }
+
+    static int DoubleNumber(int number)
+    {
+        return number * 2;
+    }
+
+    static int Difference(int a, int b)
+    {
+        return a - b;
     }
 }
