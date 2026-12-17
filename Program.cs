@@ -12,6 +12,20 @@
 
         Console.WriteLine(DoubleNumber(7));
         Console.WriteLine(Difference(15, 6));
+
+        Console.Write("Введите целое число: ");
+        int number = int.Parse(Console.ReadLine()!);
+
+        bool result = Check(number);
+
+        Console.WriteLine(result
+            ? "Условие выполняется"
+            : "Условие не выполняется");
+    }
+
+    static bool Check(int number)
+    {
+        return number % 2 == 0;
     }
 
     static void ShowMessage()
